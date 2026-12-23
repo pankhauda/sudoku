@@ -16,9 +16,3 @@ Open `index.html` in a modern browser. Choose a difficulty and press **Start pla
 - Dark mode with pink accents (toggle on the welcome and game screens)
 - Best time saved in the browser for each difficulty
 
-## Deploy with GitHub Pages
-
-1. Create a GitHub repository and upload the contents of this folder.
-2. Open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select `main` and `/ (root)`, then save.
