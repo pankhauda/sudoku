@@ -16,3 +16,4 @@ Open `index.html` in a modern browser. Choose a difficulty and press **Start pla
 - Dark mode with pink accents (toggle on the welcome and game screens)
 - Best time saved in the browser for each difficulty
 
+## Visit at: https://pankhauda.github.io/sudoku/
